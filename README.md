@@ -1,7 +1,7 @@
 # Hi, I'm Bassam AlSabbagh
 
 Mechatronics Engineering student at the **German Jordanian University** (Drones & Robotics track),
-working on robotics, autonomous systems and embedded systems. Based in Amman, Jordan.
+working on robotics, autonomous systems and embedded systems.
 
 **Now:** Research Assistant at the HCC Lab, GJU. I work on autonomous navigation for a Unitree G1
 humanoid in Python and ROS 2, with occupancy-grid mapping and SLAM from 3D lidar.
