@@ -21,4 +21,7 @@ A 3D web app that shows when a lunar lander has sunlight for power and the Earth
 **[Firefighting-Robot26](https://github.com/bassamalsabbagh/Firefighting-Robot26)** · <samp>c++ · esp32 · platformio</samp><br>
 Firmware for an ESP32 firefighting robot: a PS4 controller over Bluetooth, and an automatic mode that follows a line and stops at colour markers. 4th place, IEEE RAS HTU Student Chapter competition 2026.
 
+**[Mastermind-Locker](https://github.com/bassamalsabbagh/Mastermind-Locker)** · <samp>python · raspberry pi · i2c</samp><br>
+A locker you open by cracking a colour code: four colour sensors read the pieces, LEDs score each guess, and the lock opens when it's right. Mechatronics 1, Reykjavik University, 2025.
+
 <sub>Hardware and course projects, like vibration monitoring and CAN motor control, are written up on my <a href="https://bassamalsabbagh.vercel.app">portfolio</a>.</sub>
