@@ -1,19 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/scan-dark.svg">
-  <img src="assets/scan-light.svg" width="100%" alt="Map of the HCC Lab drawn in text characters, from my humanoid robot's lidar run of 19 November 2026. Walls and furniture are drawn by height; the robot's walk is orange.">
-</picture>
+> Mechatronics Engineering student at GJU · Drones & Robotics track
 
-<p align="center">
-  <a href="https://bassamalsabbagh.vercel.app">portfolio</a> ·
-  <a href="https://www.linkedin.com/in/b-alsabbagh">linkedin</a> ·
-  <a href="https://bassamalsabbagh.vercel.app/files/Bassam-AlSabbagh-CV.pdf">cv</a>
-</p>
+[portfolio](https://bassamalsabbagh.vercel.app) · [linkedin](https://www.linkedin.com/in/b-alsabbagh) · [cv](https://bassamalsabbagh.vercel.app/files/Bassam-AlSabbagh-CV.pdf)
 
 <h2><samp>about</samp></h2>
 
-> Mechatronics Engineering student at GJU · Drones & Robotics track
-
-Research Assistant at the HCC Lab, working on navigation for a Unitree G1 humanoid: lidar mapping, planning and safety, in Python and ROS 2. That code isn't public; the map above is from one of my runs.
+Research Assistant at the HCC Lab, working on navigation for a Unitree G1 humanoid: lidar mapping, planning and safety, in Python and ROS 2. That code isn't public.
 
 <h2><samp>stack</samp></h2>
 
