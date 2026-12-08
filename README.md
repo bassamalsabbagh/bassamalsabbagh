@@ -20,6 +20,9 @@ Maps an unseen maze with ToF sensors and flood fill, then reuses the map for a f
 **[Starreaction](https://github.com/bassamalsabbagh/Starreaction)** · <samp>typescript · react · cesiumjs</samp><br>
 A 3D web app that shows when a lunar lander has sunlight for power and the Earth in view. I led the software in a team of four, NASA Space Apps Challenge 2026 (Amman). [Live app](https://bassamalsabbagh.github.io/Starreaction/)
 
+**[Firefighting-Robot26](https://github.com/bassamalsabbagh/Firefighting-Robot26)** · <samp>c++ · esp32 · platformio</samp><br>
+Firmware for an ESP32 firefighting robot: a PS4 controller over Bluetooth, and an automatic mode that follows a line and stops at colour markers. I wrote the firmware, not the PCB; 4th of 17 teams, IEEE HTU RAS (Apr 2026).
+
 **[Piezo-Full-Tank-Sensor](https://github.com/bassamalsabbagh/Piezo-Full-Tank-Sensor)** · <samp>matlab · arduino · signal processing</samp><br>
 A full-tank sensor that never touches the water: a piezo disk senses the pump's shutdown, and one fixed RMS threshold caught 4 of 4 shutdowns with no false alarms. Team of two, Sensors & Signals, GJU (Aug 2026).
 
