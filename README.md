@@ -20,7 +20,10 @@ Maps an unseen maze with ToF sensors and flood fill, then reuses the map for a f
 **[Starreaction](https://github.com/bassamalsabbagh/Starreaction)** · <samp>typescript · react · cesiumjs</samp><br>
 A 3D web app that shows when a lunar lander has sunlight for power and the Earth in view. I led the software in a team of four, NASA Space Apps Challenge 2026 (Amman). [Live app](https://bassamalsabbagh.github.io/Starreaction/)
 
+**[Piezo-Full-Tank-Sensor](https://github.com/bassamalsabbagh/Piezo-Full-Tank-Sensor)** · <samp>matlab · arduino · signal processing</samp><br>
+A full-tank sensor that never touches the water: a piezo disk senses the pump's shutdown, and one fixed RMS threshold caught 4 of 4 shutdowns with no false alarms. Team of two, Sensors & Signals, GJU (Aug 2026).
+
 **[Mastermind-Locker](https://github.com/bassamalsabbagh/Mastermind-Locker)** · <samp>python · raspberry pi · i2c</samp><br>
 A locker you open by cracking a colour code: four colour sensors read the pieces, LEDs score each guess, and the lock opens when it's right. Team of four, Mechatronics 1, Reykjavik University (Nov 2025).
 
-<sub>Hardware and course projects, like vibration monitoring and CAN motor control, are written up on my <a href="https://bassamalsabbagh.vercel.app">portfolio</a>.</sub>
+<sub>Hardware and course projects, like CAN motor control, are written up on my <a href="https://bassamalsabbagh.vercel.app">portfolio</a>.</sub>
