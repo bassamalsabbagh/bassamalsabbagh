@@ -4,7 +4,7 @@
 
 <h2><samp>about</samp></h2>
 
-Research Assistant at the HCC Lab, GJU: sole developer of navigation and lidar for the Unitree G1 humanoid team, in Python and ROS 2. That code isn't public.
+Research Assistant at the HCC Lab, GJU: sole developer of navigation and lidar for the Unitree G1 humanoid team, in Python, later ported to ROS 2. On the real robot, 24 of 31 walks to a goal arrived (Dec 2026). That code isn't public.
 
 <h2><samp>stack</samp></h2>
 
