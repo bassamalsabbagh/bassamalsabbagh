@@ -1,5 +1,3 @@
-<a href="https://bassamalsabbagh.vercel.app"><img src="assets/snow.svg" width="100%" alt="A snowflake drawn in text characters. It grows, then light pulses along its arms and its tips twinkle while snow falls. Made with the same crystal growth model as my portfolio."></a>
-
 > Mechatronics Engineering student at GJU · Drones & Robotics track
 
 [portfolio](https://bassamalsabbagh.vercel.app) · [linkedin](https://www.linkedin.com/in/b-alsabbagh) · [cv](https://bassamalsabbagh.vercel.app/files/Bassam-AlSabbagh-CV.pdf)
