@@ -12,6 +12,9 @@ Research Assistant at the HCC Lab, GJU: sole developer of navigation and lidar f
 
 <h2><samp>projects</samp></h2>
 
+**[Unitree-G1-Navigation](https://github.com/bassamalsabbagh/Unitree-G1-Navigation)** · <samp>python · ros 2 · lidar</samp><br>
+A humanoid robot that walks to a point I tap on its map, around obstacles and people. Sole developer of its navigation and lidar, HCC Lab, GJU; 7 of 8 walks to a map point arrived on the real robot (Dec 2026). [Watch the video](https://bassamalsabbagh.vercel.app/media/video/g1-walk-to-point.mp4)
+
 **[Maze-Solver-Micromouse](https://github.com/bassamalsabbagh/Maze-Solver-Micromouse)** · <samp>c++ · esp32 · platformio</samp><br>
 Maps an unseen maze with ToF sensors and flood fill, then reuses the map for a faster run. Sole programmer in a team of two; 3rd of 60+ teams, IEEE HTU RAS National Competition (Oct 2026).
 
