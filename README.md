@@ -4,7 +4,7 @@
 
 <h2><samp>about</samp></h2>
 
-Research Assistant at the HCC Lab, GJU: sole developer of navigation and lidar for the Unitree G1 humanoid team, in Python, later ported to ROS 2. On the real robot, 24 of 31 walks to a goal arrived (Dec 2026). That code isn't public.
+Research Assistant at the HCC Lab, GJU: responsible for navigation and lidar for the Unitree G1 humanoid team, in Python. On the real robot, 24 of 31 walks to a goal arrived (Dec 2026). A ROS 2 version runs in simulation. That code isn't public.
 
 <h2><samp>stack</samp></h2>
 
@@ -13,7 +13,7 @@ Research Assistant at the HCC Lab, GJU: sole developer of navigation and lidar f
 <h2><samp>projects</samp></h2>
 
 **[Unitree-G1-Navigation](https://github.com/bassamalsabbagh/Unitree-G1-Navigation)** · <samp>python · ros 2 · lidar</samp><br>
-A humanoid robot that walks to a point I tap on its map, around obstacles and people. Sole developer of its navigation and lidar, HCC Lab, GJU; 7 of 8 walks to a map point arrived on the real robot (Dec 2026). [Watch the video](https://bassamalsabbagh.vercel.app/media/video/g1-walk-to-point.mp4)
+A humanoid robot that walks to a point I tap on its map, around obstacles and people. Responsible for its navigation and lidar, HCC Lab, GJU; 7 of 8 walks to a map point arrived on the real robot (Dec 2026). [Watch the video](https://bassamalsabbagh.vercel.app/media/video/g1-walk-to-point.mp4)
 
 **[Maze-Solver-Micromouse](https://github.com/bassamalsabbagh/Maze-Solver-Micromouse)** · <samp>c++ · esp32 · platformio</samp><br>
 Maps an unseen maze with ToF sensors and flood fill, then reuses the map for a faster run. Sole programmer in a team of two; 3rd of 60+ teams, IEEE HTU RAS National Competition (Oct 2026).
