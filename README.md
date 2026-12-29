@@ -28,6 +28,6 @@ Firmware for an ESP32 firefighting robot: a PS4 controller over Bluetooth, and a
 A full-tank sensor that never touches the water: a piezo disk senses the pump's shutdown, and one fixed RMS threshold caught 4 of 4 shutdowns with no false alarms. Sensors & Signals, GJU (Aug 2026).
 
 **[Mastermind-Locker](https://github.com/bassamalsabbagh/Mastermind-Locker)** · <samp>python · raspberry pi · i2c</samp><br>
-A locker you open by cracking a colour code: four colour sensors read the pieces, LEDs score each guess, and the lock opens when it's right. Team of four, Mechatronics 1, Reykjavik University (Nov 2025).
+A locker you open by cracking a colour code: four colour sensors read the pieces, LEDs score each guess, and the lock opens when it's right. Team of four, Mechatronics I, Reykjavik University (Nov 2025).
 
 <sub>Hardware and course projects, like CAN motor control, are written up on my <a href="https://bassamalsabbagh.vercel.app">portfolio</a>.</sub>
